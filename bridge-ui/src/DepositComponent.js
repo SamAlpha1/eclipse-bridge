@@ -31,7 +31,7 @@ const DepositComponent = () => {
       return ethers.hexlify(decoded);
     } catch (error) {
       console.error('Invalid Solana address', error);
-      throw new Error('Invalid Solana address');
+      throw new Error('Invalid Solana address', { cause: error });
     }
   };
 
