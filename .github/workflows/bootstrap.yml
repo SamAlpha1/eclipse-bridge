@@ -90,3 +90,5 @@ jobs:
           git add -A
           git commit -m "Import and personalize Eclipse bridge toolkit"
           git push origin main
+
+# bootstrap trigger
