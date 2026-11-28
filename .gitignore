@@ -7,3 +7,12 @@ yarn-error.log*
 lerna-debug.log*
 .pnpm-debug.log*
 private-key.txt
+
+# Local secrets and wallet material
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+private-key.txt
+example-private-key.txt
