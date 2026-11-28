@@ -15,7 +15,7 @@
     "@solana/web3.js": "^3.2.1",
     "bs58": "^6.0.0",
     "commander": "^12.1.0",
-    "viem": "^2.18.4"
+    "viem": "^2.58.6"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
