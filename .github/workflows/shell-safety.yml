@@ -29,7 +29,7 @@ jobs:
             home="$(mktemp -d)"
             touch "$home/key"
             set +e
-            printf '1\\n0x1111111111111111111111111111111111111111\\n2\\n%s/key\\n3\\n11111111111111111111111111111111\\n4\\n%s\\n5\\nsepolia\\n6\\n\\n7\\n%s\\n8\\n' "$home" "$amount" "$count" | HOME="$home" bash run.sh >"$home/output" 2>&1
+            printf '1\n0x1111111111111111111111111111111111111111\n2\n%s/key\n3\n11111111111111111111111111111111\n4\n%s\n5\nsepolia\n6\n\n7\n%s\n8\n' "$home" "$amount" "$count" | HOME="$home" bash run.sh >"$home/output" 2>&1
             status=$?
             set -e
             test "$status" -ne 0
