@@ -31,6 +31,6 @@ export function getPrivateKeyFromFile(filePath) {
     }
     return key;
   } catch (error) {
-    throw new Error(`Failed to read a valid private key: ${error.message}`);
+    throw new Error(`Failed to read a valid private key: ${error.message}`, { cause: error });
   }
 }
