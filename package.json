@@ -7,7 +7,7 @@
   "bin": {
     "eclipse-deposit": "bin/cli.js"
   },
-  "repository": "https://github.com/SamAlpha1/-eclipse-bridge",
+  "repository": "https://github.com/SamAlpha1/eclipse-bridge",
   "author": "Eclipse Labs Team",
   "license": "Apache-2.0",
   "private": false,
