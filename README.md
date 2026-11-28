@@ -31,7 +31,7 @@ npm start
 
 ## Security
 
-Never commit a real private key. `example-private-key.txt` contains example-format data only.
+Never commit private keys, RPC provider tokens, or `.env` files. The repository does not ship a private-key example file. Store the key in a local file outside the repository and pass its path to the CLI.\n\nRPC endpoints can be configured with `MAINNET_RPC_URL` and `SEPOLIA_RPC_URL`; public endpoints are used as rate-limited development fallbacks. If you previously used an RPC URL containing a provider token, revoke or rotate that token in the provider dashboard.
 
 ## License
 
