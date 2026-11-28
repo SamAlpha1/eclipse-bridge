@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ethers } from 'ethers';
-import { PublicKey } from '@solana/web3.js';
+import bs58 from 'bs58';
 import './DepositComponent.css'; 
 
 
@@ -24,8 +24,11 @@ const DepositComponent = () => {
 
   const solanaToBytes32 = (solanaAddress) => {
     try {
-      const publicKey = new PublicKey(solanaAddress);
-      return ethers.hexlify(publicKey.toBytes().slice(0, 32));
+      const decoded = bs58.decode(solanaAddress);
+      if (decoded.length !== 32) {
+        throw new Error('Solana address must decode to exactly 32 bytes');
+      }
+      return ethers.hexlify(decoded);
     } catch (error) {
       console.error('Invalid Solana address', error);
       throw new Error('Invalid Solana address');
