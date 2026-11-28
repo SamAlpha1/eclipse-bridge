@@ -69,7 +69,7 @@ if [[ ! "$amount" =~ ^[0-9]+([.][0-9]+)?$ || ! "$amount" =~ [1-9] ]]; then
   echo "Amount must be a positive decimal ETH value." >&2
   exit 1
 fi
-if [[ ! "$num_transactions" =~ ^[1-9]([0-9])?$ ]]; then
+if [[ ! "$num_transactions" =~ ^(10|[1-9])$ ]]; then
   echo "Transaction count must be an integer from 1 to 10." >&2
   exit 1
 fi
