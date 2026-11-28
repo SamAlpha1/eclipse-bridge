@@ -45,6 +45,8 @@ jobs:
           cache-dependency-path: bridge-ui/package-lock.json
       - name: Install locked UI dependencies
         run: npm ci --prefix bridge-ui --no-audit --no-fund
+      - name: Test UI
+        run: npm test --prefix bridge-ui -- --watchAll=false
       - name: Build production UI
         run: npm run build --prefix bridge-ui
         env:
