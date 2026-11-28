@@ -1,0 +1,28 @@
+name: Shell Safety
+
+on:
+  push:
+    paths:
+      - "run.sh"
+      - ".github/workflows/shell-safety.yml"
+  pull_request:
+    paths:
+      - "run.sh"
+      - ".github/workflows/shell-safety.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  shell-safety:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Bash syntax
+        run: bash -n run.sh
+      - name: Reject dynamic shell evaluation
+        run: |
+          if grep -En '(^|[[:space:]])(eval|source)([[:space:]]|$)' run.sh; then
+            echo "Unsafe dynamic shell execution found."
+            exit 1
+          fi
