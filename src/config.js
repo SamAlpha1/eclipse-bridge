@@ -12,7 +12,9 @@ export const NETWORK_CONFIG = {
   sepolia: {
     etherBridgeAddress: '0x11b8db6bb77ad8cb9af09d0867bb6b92477dd68e',
     chain: sepolia,
-    rpc: process.env.SEPOLIA_RPC_URL || 'https://ethereum-sepolia-rpc.publicnode.com',
+    rpc:
+      process.env.SEPOLIA_RPC_URL ||
+      'https://ethereum-sepolia-rpc.publicnode.com',
   },
 };
 
@@ -23,7 +25,9 @@ export function getPrivateKeyFromFile(filePath) {
   try {
     const key = readFileSync(filePath, 'utf8').trim();
     if (!/^(0x)?[0-9a-fA-F]{64}$/.test(key)) {
-      throw new Error('Private-key file must contain exactly one 32-byte hexadecimal key.');
+      throw new Error(
+        'Private-key file must contain exactly one 32-byte hexadecimal key.',
+      );
     }
     return key;
   } catch (error) {
