@@ -13,7 +13,7 @@
   "private": false,
   "dependencies": {
     "bs58": "^6.0.0",
-    "commander": "^12.1.0",
+    "commander": "^15.1.0",
     "viem": "^2.58.6"
   },
   "devDependencies": {
