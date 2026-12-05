@@ -14,7 +14,7 @@
   "dependencies": {
     "bs58": "^6.0.0",
     "commander": "^12.1.0",
-    "viem": "^2.58.6"
+    "viem": "^2.58.8"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
